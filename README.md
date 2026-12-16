@@ -113,3 +113,7 @@ docker rm web
 ```
 
 ![Conflit de nom](captures/05-conflit-nom-web.png)
+
+## WordPress fonctionnel
+
+![WordPress fonctionnel](captures/13-wordpress-fonctionnel.png)
