@@ -1,6 +1,6 @@
 # TP Docker – Niveau 3 : Docker Compose
 
-Niveaux 1 et 2 : voir le branche `master`.
+Niveau 1 : voir la branche `master` · Niveau 2 : voir la branche `nivel-2`.
 
 ## Objectifs
 
